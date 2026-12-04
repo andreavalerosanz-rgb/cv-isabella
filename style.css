@@ -173,6 +173,7 @@ hr { border: 0; margin: 22px 0; height: 6px; }
   text-align: center;
 }
 .name span { display: block; transform: scaleY(1.45); transform-origin: 50% 100%; margin-top: .42em; }
+.name span + span { margin-top: .8em; } /* room for the scaled Ñ tilde */
 .role {
   margin: 14px 0 0;
   text-align: center;
