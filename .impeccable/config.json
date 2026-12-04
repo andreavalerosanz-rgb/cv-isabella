@@ -1,0 +1,80 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-04T17:50:02.904Z",
+        "reason": "agent decision: root chooser is a temporary noindex page, not a proposal"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-04T17:50:02.908Z",
+        "reason": "agent decision: links carry 1.5rem padding inside the ruled list"
+      },
+      {
+        "rule": "clipped-overflow-container",
+        "value": "*",
+        "files": [
+          "latte/index.html"
+        ],
+        "createdAt": "2026-12-04T17:50:02.911Z",
+        "reason": "agent decision: overflow-x clip on hero only contains the saucer shadow; no popovers"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "latte/index.html"
+        ],
+        "createdAt": "2026-12-04T17:50:02.915Z",
+        "reason": "agent decision: false positive, h1/h2 sized via CSS variables in style.css are far larger than body"
+      },
+      {
+        "rule": "all-caps-body",
+        "value": "*",
+        "files": [
+          "riso/index.html"
+        ],
+        "createdAt": "2026-12-04T17:50:06.405Z",
+        "reason": "agent decision: skills list is short poster-style display caps in the riso world, not running body"
+      },
+      {
+        "rule": "tight-leading",
+        "value": "*",
+        "files": [
+          "riso/index.html"
+        ],
+        "createdAt": "2026-12-04T17:50:06.409Z",
+        "reason": "agent decision: 1.08 leading applies to the stacked display-caps skills list"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "riso/index.html"
+        ],
+        "createdAt": "2026-12-04T17:50:06.413Z",
+        "reason": "agent decision: tear-off email tabs sit flush on their perforation by design"
+      },
+      {
+        "rule": "organic-clip-path",
+        "value": "*",
+        "files": [
+          "riso/index.html"
+        ],
+        "createdAt": "2026-12-04T17:50:06.417Z",
+        "reason": "agent decision: polygons are deliberate cut-paper ragged edges on banner/tape/band, not a photo contour"
+      }
+    ]
+  }
+}

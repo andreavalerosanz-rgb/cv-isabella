@@ -1,0 +1,4 @@
+exclude:
+  - PRODUCT.md
+  - src
+  - README.md
